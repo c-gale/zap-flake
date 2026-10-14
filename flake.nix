@@ -14,15 +14,15 @@
         pname = "zap";
         version = "0.6.28";
 
-        nativeBuildInputs = [
-          pkgs.autoPatchelfHook
-          pkgs.unzip
+        nativeBuildInputs = with pkgs; [
+          autoPatchelfHook
+          unzip
         ];
 
-        buildInputs = [
-          pkgs.zlib
-          pkgs.openssl_3
-          pkgs.libgcc
+        buildInputs = with pkgs; [
+          zlib
+          openssl
+          libgcc
         ];
 
         src = pkgs.fetchzip {
